@@ -1196,9 +1196,9 @@
               <span class="tag tag-brass">ZERO BSMI / NCC / PIF</span>
             </div>
             <h1 class="s1-display-title" data-editable>台灣輕備貨電商<br /><span class="c-brass">硬核選品</span>與全通路實戰</h1>
-            <p class="s1-sub" data-editable>專為「獨立商號＋會計團隊」打造的極簡實戰手冊：<span id="s1-sku-count-inline">55</span> 款校準 1688 貨源價格的免認證藍海 SKU、完整客群/平台/宣傳打法、即時毛利與 ROAS 試算終端。</p>
+            <p class="s1-sub" data-editable>專為「獨立商號＋會計團隊」打造的極簡實戰手冊：<span id="s1-sku-count-inline">63</span> 款校準 1688 貨源價格的免認證藍海 SKU、完整客群/平台/宣傳打法、即時毛利與 ROAS 試算終端。</p>
             <div class="s1-actions">
-              <button type="button" class="btn-editorial-primary" onclick="goToSlide(4)">進入 <span class="js-total-sku">55</span> 款藍海選品資料庫 →</button>
+              <button type="button" class="btn-editorial-primary" onclick="goToSlide(4)">進入 <span class="js-total-sku">63</span> 款藍海選品資料庫 →</button>
               <button type="button" class="btn-editorial-ghost" onclick="goToSlide(8)">開啟 2026 毛利與 ROAS 終端</button>
               <button type="button" class="btn-editorial-ghost" id="s1-open-shortlist">★ 待測清單 (<span class="js-shortlist-count">0</span>)</button>
             </div>
@@ -1223,7 +1223,7 @@
             </div>
           </div>
           <div class="s1-bottom-strip">
-            <div class="s1-metric"><div class="editorial c-brass" style="font-size:28px;"><span class="js-total-sku">55</span> SKUs</div><div style="font-size:14px;color:var(--muted);margin-top:4px;">10 大免認證分類・附客群/平台/宣傳打法</div></div>
+            <div class="s1-metric"><div class="editorial c-brass" style="font-size:28px;"><span class="js-total-sku">63</span> SKUs</div><div style="font-size:14px;color:var(--muted);margin-top:4px;">10 大輕備貨分類＋代發免備貨專區・附客群/平台/宣傳打法</div></div>
             <div class="s1-metric"><div class="editorial c-vermilion" style="font-size:28px;">1688 SYNC</div><div style="font-size:14px;color:var(--muted);margin-top:4px;">同步 1688 批發區間與匯率運費即時校準</div></div>
             <div class="s1-metric"><div class="editorial c-sage" style="font-size:28px;">0 CERT TRAP</div><div style="font-size:14px;color:var(--muted);margin-top:4px;">繞開 BSMI / NCC / PIF 2026.7 法規紅線</div></div>
             <div class="s1-metric"><div class="editorial c-ink" style="font-size:28px;">LIVE P&amp;L</div><div style="font-size:14px;color:var(--muted);margin-top:4px;">五通路淨利、廣告 CPA 模擬與文案生成</div></div>
@@ -1349,8 +1349,8 @@
       <section class="slide active" data-slide="4" data-title="核心王牌：55 款免認證藍海 SKU 資料庫">
         <div class="folio-header">
           <div>
-            <div class="folio-kicker">04 // SOURCING INTELLIGENCE — <span class="js-total-sku">55</span> CALIBRATED SKUS</div>
-            <h2 class="folio-title" data-editable><span class="js-total-sku">55</span> 款免認證台灣藍海選品資料庫</h2>
+            <div class="folio-kicker">04 // SOURCING INTELLIGENCE — <span class="js-total-sku">63</span> CALIBRATED SKUS</div>
+            <h2 class="folio-title" data-editable><span class="js-total-sku">63</span> 款免認證台灣藍海選品資料庫</h2>
           </div>
           <div class="folio-header-right">
             <button type="button" class="btn-ghost-sm" id="btn-toggle-sync">⚙ 1688 匯率運費校準</button>
@@ -1367,11 +1367,19 @@
             <label class="sync-field-inline">報關海快 (NT$/kg)<input id="sync-freight" class="sync-mini-input" type="number" step="5" min="30" max="300" value="85" /></label>
             <label class="sync-field-inline">關稅+營業稅 (%)<input id="sync-tax" class="sync-mini-input" type="number" step="1" min="0" max="25" value="5" /></label>
             <label class="sync-field-inline">台灣包材人工 (NT$)<input id="sync-pack" class="sync-mini-input" type="number" step="5" min="0" max="200" value="25" /></label>
+            <label class="sync-field-inline" title="代發專區：1688 一件代發 → 集運倉 → 直送台灣買家，每件最低以 0.5kg 計">代發集運直郵 (NT$/kg)<input id="sync-ds-freight" class="sync-mini-input" type="number" step="5" min="40" max="400" value="140" /></label>
           </div>
           <div style="display:flex;align-items:center;gap:8px;">
             <span class="mono c-sage" style="font-size:11.5px;">即時重算全庫落地成本與淨利率</span>
             <button type="button" class="btn-ghost-sm" id="btn-sync-reset" style="padding:5px 10px;font-size:12px;">重設預設</button>
           </div>
+        </div>
+
+        <!-- 代發免備貨專區說明（切換到 DRP 分類時顯示） -->
+        <div id="drp-banner" style="display:none;border:1px solid var(--rule);border-left:4px solid #DB2777;border-radius:var(--radius-sm);background:var(--surface);padding:10px 14px;margin-bottom:10px;font-size:13px;line-height:1.55;color:var(--ink);">
+          <div class="mono" style="font-size:11.5px;font-weight:700;color:#DB2777;letter-spacing:0.06em;margin-bottom:4px;">ZERO-STOCK DROPSHIP // 代發免備貨模式：客人下單 → 1688 一件代發 → 集運倉 → 直送台灣買家（約 7–14 天）</div>
+          <div><strong>成本算法：</strong>(1688 代發價 + 國內快遞 ¥5) × 匯率 + max(重量, 0.5kg) × 代發集運直郵費；工廠中性包裝出貨，不計台灣包材；蝦皮另計<strong>較長備貨預購服務費 3%</strong>。</div>
+          <div class="c-muted" style="margin-top:3px;"><strong class="c-vermilion">必看：</strong>買家需完成 <strong>EZ WAY 易利委實名認證</strong>才能通關；完稅價格（商品＋運費）≤ NT$2,000 且同一人半年內第 1–6 次才免稅；momo／酷澎要求快速出貨不適用，主攻蝦皮較長備貨、賣貨便、露天。週銷穩定 ≥5 單請轉回上方輕備貨模式。</div>
         </div>
 
         <!-- 分類膠囊 + 排序 + 搜尋 -->
@@ -1465,7 +1473,7 @@
                 <div class="mono c-dim" id="d-rmb-range" style="font-size:11.5px;margin-top:2px;"></div>
               </div>
               <div class="wf-cell">
-                <div class="mono c-muted" style="font-size:11.5px;">正式報關落地</div>
+                <div class="mono c-muted" id="d-landed-label" style="font-size:11.5px;">正式報關落地</div>
                 <div class="mono c-brass" id="d-landed" style="font-size:22px;font-weight:700;margin-top:2px;line-height:1.15;"></div>
                 <div class="mono c-dim" id="d-weight" style="font-size:11.5px;margin-top:2px;"></div>
               </div>
@@ -1947,7 +1955,7 @@
               <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;font-size:16px;color:var(--muted);line-height:1.6;">
                 <li><strong class="c-ink">01 —</strong> 對齊會計與報關行，完成 401 進項與電子發票自動化串接。</li>
                 <li><strong class="c-ink">02 —</strong> 建置「AI 台灣化改寫＋違禁詞攔截」與「2026 利潤計算」腳本。</li>
-                <li><strong class="c-ink">03 —</strong> 從第 4 頁 <span class="js-total-sku">55</span> 款資料庫挑出 <strong class="c-brass">8–10 款藍海品</strong>，向 1688 實力商家拿樣品實測質感。</li>
+                <li><strong class="c-ink">03 —</strong> 從第 4 頁 <span class="js-total-sku">63</span> 款資料庫挑出 <strong class="c-brass">8–10 款藍海品</strong>，向 1688 實力商家拿樣品實測質感。</li>
               </ul>
             </div>
             <div style="border-top:1px solid var(--rule);padding-top:12px;"><div class="mono c-brass" style="font-size:12px;margin-bottom:4px;">GATE KPI</div><div style="font-size:15.5px;">實測樣品無瑕疵＋繁中賣點圖與報關路徑就緒</div></div>
@@ -2343,6 +2351,7 @@
       }
 
       const CAT_META = {
+        WGG: { label: '王哥哥工作室精選', color: '#7C3AED', badge: 'WGG · 60% HE MOD' },
         DSK: { label: '桌搭/鍵盤', color: '#2563EB', badge: '6063 CNC ALUM' },
         HOM: { label: '租屋/收納', color: '#059669', badge: 'NO-DRILL HOME' },
         PRT: { label: '專車/耗材', color: '#FF4520', badge: '3D FIT / PARTS' },
@@ -2352,11 +2361,19 @@
         PET: { label: '寵物照護', color: '#EA580C', badge: 'PET CARE' },
         COF: { label: '手沖咖啡', color: '#92400E', badge: 'BARISTA TOOL' },
         EDC: { label: '差旅/EDC', color: '#0F172A', badge: 'TRAVEL & EDC' },
-        FIT: { label: '居家/健身', color: '#16A34A', badge: 'ZERO-POWER FIT' }
+        FIT: { label: '居家/健身', color: '#16A34A', badge: 'ZERO-POWER FIT' },
+        DRP: { label: '代發免備貨', color: '#DB2777', badge: 'ZERO-STOCK DROPSHIP' }
       };
 
       function getStudioShapes(artKey, accent) {
         const shapes = {
+          he_case: '<path d="M84 186 L120 132 L316 132 L280 186 Z" fill="#334155" stroke="' + accent + '" stroke-width="2.5"/><path d="M84 186 L280 186 L280 210 L84 210 Z" fill="#1E293B" stroke="#475569" stroke-width="2"/><path d="M280 186 L316 132 L316 156 L280 210 Z" fill="#0F172A"/><path d="M118 172 L140 142 L284 142 L262 172 Z" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/><line x1="140" y1="157" x2="270" y2="157" stroke="' + accent + '" stroke-width="2" stroke-dasharray="6 4"/><rect x="170" y="194" width="44" height="6" rx="3" fill="' + accent + '"/>',
+          foam_kit: '<rect x="96" y="96" width="196" height="40" rx="6" fill="#FCD34D" fill-opacity="0.85"/><rect x="108" y="146" width="196" height="34" rx="6" fill="#E2E8F0" fill-opacity="0.9"/><rect x="120" y="190" width="196" height="30" rx="6" fill="' + accent + '" fill-opacity="0.8"/><circle cx="130" cy="116" r="5" fill="#B45309"/><circle cx="160" cy="116" r="5" fill="#B45309"/><circle cx="190" cy="116" r="5" fill="#B45309"/><circle cx="220" cy="116" r="5" fill="#B45309"/><circle cx="250" cy="116" r="5" fill="#B45309"/>',
+          plate: '<path d="M80 184 L124 120 L320 120 L276 184 Z" fill="#1E293B" stroke="' + accent + '" stroke-width="2.5"/><g fill="#0F172A" stroke="#64748B" stroke-width="1"><rect x="136" y="132" width="18" height="14"/><rect x="162" y="132" width="18" height="14"/><rect x="188" y="132" width="18" height="14"/><rect x="214" y="132" width="18" height="14"/><rect x="240" y="132" width="18" height="14"/><rect x="124" y="154" width="18" height="14"/><rect x="150" y="154" width="18" height="14"/><rect x="176" y="154" width="18" height="14"/><rect x="202" y="154" width="18" height="14"/><rect x="228" y="154" width="38" height="14"/></g>',
+          stabs: '<rect x="96" y="150" width="208" height="16" rx="5" fill="#CBD5E1"/><rect x="104" y="118" width="40" height="44" rx="6" fill="#334155" stroke="' + accent + '" stroke-width="2"/><rect x="256" y="118" width="40" height="44" rx="6" fill="#334155" stroke="' + accent + '" stroke-width="2"/><rect x="116" y="104" width="16" height="22" rx="3" fill="#E2E8F0"/><rect x="268" y="104" width="16" height="22" rx="3" fill="#E2E8F0"/><rect x="150" y="196" width="100" height="26" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="2"/>',
+          coil_cable: '<path d="M96 210 L150 210" stroke="#334155" stroke-width="10" stroke-linecap="round"/><g fill="none" stroke="' + accent + '" stroke-width="9"><ellipse cx="166" cy="190" rx="10" ry="26"/><ellipse cx="184" cy="190" rx="10" ry="26"/><ellipse cx="202" cy="190" rx="10" ry="26"/><ellipse cx="220" cy="190" rx="10" ry="26"/><ellipse cx="238" cy="190" rx="10" ry="26"/></g><path d="M250 166 Q290 120 304 96" stroke="#334155" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="290" y="74" width="26" height="30" rx="5" fill="#CBD5E1"/><rect x="82" y="200" width="22" height="20" rx="4" fill="#CBD5E1"/>',
+          switch_tester: '<rect x="96" y="150" width="208" height="72" rx="12" fill="#1E293B" stroke="#475569" stroke-width="2"/><g stroke="#0F172A" stroke-width="2"><rect x="112" y="118" width="40" height="38" rx="6" fill="' + accent + '"/><rect x="160" y="118" width="40" height="38" rx="6" fill="#CBD5E1"/><rect x="208" y="118" width="40" height="38" rx="6" fill="#FCD34D"/><rect x="256" y="118" width="32" height="38" rx="6" fill="#94A3B8"/></g><line x1="110" y1="190" x2="290" y2="190" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4"/>',
+          artisan: '<path d="M140 222 L156 132 L244 132 L260 222 Z" fill="#E2E8F0" fill-opacity="0.22" stroke="#CBD5E1" stroke-width="3"/><path d="M152 210 Q200 176 248 210 L252 222 L148 222 Z" fill="' + accent + '" fill-opacity="0.75"/><circle cx="200" cy="168" r="18" fill="#FCD34D" fill-opacity="0.9"/><path d="M174 196 Q186 184 198 196 Q210 184 222 196" fill="none" stroke="#FFFFFF" stroke-width="2"/>',
           laptop_stand: '<rect x="112" y="218" width="176" height="24" rx="6" fill="#334155"/><rect x="132" y="102" width="16" height="122" rx="4" fill="#94A3B8"/><rect x="158" y="88" width="14" height="136" rx="4" fill="#CBD5E1"/><rect x="184" y="116" width="104" height="106" rx="8" fill="#1E293B" stroke="' + accent + '" stroke-width="2"/><line x1="202" y1="140" x2="270" y2="140" stroke="' + accent + '" stroke-width="3" stroke-linecap="round"/>',
           laptop_riser: '<path d="M108 232 L145 162 L288 162 L252 232 Z" fill="none" stroke="#64748B" stroke-width="8" stroke-linejoin="round"/><rect x="128" y="142" width="152" height="14" rx="4" fill="#334155"/><path d="M138 142 L175 88 L294 88 L262 142 Z" fill="#1E293B" stroke="' + accent + '" stroke-width="2"/>',
           fridge_rack: '<rect x="126" y="76" width="148" height="168" rx="10" fill="#1E293B" stroke="#475569" stroke-width="2"/><rect x="138" y="96" width="124" height="36" rx="4" fill="#334155"/><rect x="148" y="84" width="22" height="24" rx="3" fill="' + accent + '"/><rect x="178" y="80" width="22" height="28" rx="3" fill="#94A3B8"/><rect x="138" y="152" width="124" height="34" rx="4" fill="#334155"/><rect x="148" y="212" width="104" height="10" rx="5" fill="#CBD5E1"/>',
@@ -2381,7 +2398,15 @@
           fabric_bands: '<ellipse cx="164" cy="136" rx="60" ry="24" fill="none" stroke="' + accent + '" stroke-width="16"/><ellipse cx="210" cy="166" rx="64" ry="26" fill="none" stroke="#334155" stroke-width="16"/><ellipse cx="188" cy="198" rx="68" ry="26" fill="none" stroke="#64748B" stroke-width="16"/>',
           pushup_board: '<path d="M98 188 L138 122 L262 122 L302 188 Z" fill="#1E293B" stroke="#475569" stroke-width="2"/><line x1="138" y1="154" x2="178" y2="154" stroke="#FF4520" stroke-width="6" stroke-linecap="round"/><line x1="222" y1="154" x2="262" y2="154" stroke="' + accent + '" stroke-width="6" stroke-linecap="round"/><path d="M132 132 L132 114 L172 114 L172 132 M228 132 L228 114 L268 114 L268 132" fill="none" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>',
           hand_gripper: '<path d="M148 224 L178 124 L222 124 L252 224" fill="none" stroke="#334155" stroke-width="22" stroke-linecap="round"/><circle cx="200" cy="110" r="22" fill="none" stroke="#94A3B8" stroke-width="6"/><rect x="184" y="152" width="32" height="20" rx="4" fill="' + accent + '"/>',
-          yoga_set: '<rect x="112" y="102" width="144" height="128" rx="18" fill="#1E293B" stroke="' + accent + '" stroke-width="2.5"/><circle cx="256" cy="166" r="24" fill="#334155" stroke="' + accent + '" stroke-width="2"/><rect x="136" y="196" width="110" height="44" rx="6" fill="#92400E" stroke="#D97706" stroke-width="1.5"/>'
+          yoga_set: '<rect x="112" y="102" width="144" height="128" rx="18" fill="#1E293B" stroke="' + accent + '" stroke-width="2.5"/><circle cx="256" cy="166" r="24" fill="#334155" stroke="' + accent + '" stroke-width="2"/><rect x="136" y="196" width="110" height="44" rx="6" fill="#92400E" stroke="#D97706" stroke-width="1.5"/>',
+          keycaps: '<rect x="96" y="150" width="208" height="84" rx="10" fill="#1E293B" stroke="#475569" stroke-width="2"/><rect x="110" y="162" width="34" height="28" rx="5" fill="' + accent + '"/><rect x="150" y="162" width="34" height="28" rx="5" fill="#CBD5E1"/><rect x="190" y="162" width="34" height="28" rx="5" fill="#CBD5E1"/><rect x="230" y="162" width="60" height="28" rx="5" fill="#94A3B8"/><rect x="110" y="196" width="180" height="26" rx="5" fill="#64748B"/><path d="M150 108 L176 92 L202 108 L202 136 L150 136 Z" fill="' + accent + '" fill-opacity="0.85"/>',
+          necklace: '<path d="M126 92 Q200 236 274 92" fill="none" stroke="#CBD5E1" stroke-width="4"/><path d="M146 92 Q200 196 254 92" fill="none" stroke="#94A3B8" stroke-width="3" stroke-dasharray="3 3"/><circle cx="200" cy="168" r="12" fill="none" stroke="' + accent + '" stroke-width="4"/><path d="M200 194 L208 206 L200 218 L192 206 Z" fill="' + accent + '"/>',
+          pet_tag: '<circle cx="168" cy="166" r="50" fill="#94A3B8" stroke="#CBD5E1" stroke-width="4"/><circle cx="168" cy="126" r="6" fill="#0F172A"/><line x1="140" y1="166" x2="196" y2="166" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/><line x1="148" y1="182" x2="188" y2="182" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/><path d="M232 130 C232 118 252 118 252 130 L284 130 C296 130 296 150 284 150 L284 182 C296 182 296 202 284 202 L252 202 C252 214 232 214 232 202 Z" fill="' + accent + '" fill-opacity="0.85"/>',
+          magsafe_wallet: '<rect x="128" y="76" width="112" height="176" rx="20" fill="#1E293B" stroke="#475569" stroke-width="2"/><circle cx="184" cy="164" r="38" fill="none" stroke="#94A3B8" stroke-width="3" stroke-dasharray="5 4"/><rect x="200" y="118" width="88" height="92" rx="12" fill="' + accent + '" fill-opacity="0.9"/><rect x="214" y="132" width="60" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.6"/><circle cx="244" cy="186" r="14" fill="none" stroke="#FFFFFF" stroke-width="4"/>',
+          sun_jacket: '<path d="M152 96 Q200 70 248 96 L292 128 L270 160 L252 148 L252 238 L148 238 L148 148 L130 160 L108 128 Z" fill="#334155" stroke="' + accent + '" stroke-width="2"/><path d="M168 96 Q200 128 232 96" fill="none" stroke="#CBD5E1" stroke-width="3"/><line x1="200" y1="112" x2="200" y2="238" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 3"/><path d="M164 92 Q200 62 236 92" fill="none" stroke="' + accent + '" stroke-width="6" stroke-linecap="round"/>',
+          acrylic_stand: '<rect x="146" y="70" width="108" height="150" rx="10" fill="#E2E8F0" fill-opacity="0.16" stroke="#CBD5E1" stroke-width="3"/><circle cx="200" cy="120" r="24" fill="' + accent + '" fill-opacity="0.8"/><path d="M168 196 Q200 146 232 196 Z" fill="' + accent + '" fill-opacity="0.6"/><ellipse cx="200" cy="232" rx="72" ry="14" fill="#334155" stroke="#94A3B8" stroke-width="2"/>',
+          desk_mat: '<path d="M84 170 L136 112 L316 112 L264 170 Z" fill="#1E293B" stroke="' + accent + '" stroke-width="2"/><path d="M84 170 L264 170 L264 180 L84 180 Z" fill="' + accent + '" fill-opacity="0.75"/><path d="M160 150 L176 128 L236 128 L220 150 Z" fill="#475569"/><ellipse cx="248" cy="134" rx="10" ry="6" fill="#94A3B8"/>',
+          dumpling_bag: '<path d="M110 196 Q110 120 200 120 Q290 120 290 196 Q290 226 200 226 Q110 226 110 196 Z" fill="#334155" stroke="#475569" stroke-width="2"/><path d="M130 168 Q200 150 270 168" fill="none" stroke="' + accent + '" stroke-width="3"/><path d="M128 150 Q200 40 272 150" fill="none" stroke="#64748B" stroke-width="8" stroke-linecap="round"/><rect x="186" y="160" width="28" height="12" rx="3" fill="' + accent + '"/>'
         };
         return shapes[artKey] || '<rect x="136" y="100" width="128" height="128" rx="18" fill="#1E293B" stroke="' + accent + '" stroke-width="2.5"/><circle cx="200" cy="164" r="28" fill="' + accent + '" fill-opacity="0.25" stroke="' + accent + '" stroke-width="2"/>';
       }
@@ -2701,10 +2726,23 @@
         { id: 'FIT-02', cat: 'FIT', catLabel: '居家/健身', name: '加厚防滑「織布蜜桃臀彈力圈 3 磅數組＋無繩/有繩雙用軸承跳繩」', spec: '寬版棉滌氨綸內嵌防滑乳膠絲（絕不捲邊勒肉），配 360° 雙鋼軸承重力球無繩跳繩（套房零噪音）。', rmb: 32, rmbRange: '¥24–¥42', weight: 0.68, price: 780, q1688: '防滑织布弹力圈 三件套 无绳负重跳绳 组合', art: 'fabric_bands', pain: '傳統純乳膠片一蹲就捲成一條勒紅大腿，套房跳傳統長繩會打到天花板又吵到樓下鄰居。', audience: '20–38 歲居家有氧／練臀女孩、不想去健身房月費的租屋上班族。', platforms: '測款：IG Reels/Threads 導流賣貨便＋蝦皮 → 放量：momo mo店+＋酷澎', promo: '拍「乳膠片捲邊尷尬 vs 織布寬圈深蹲完全不滑動＋客廳原地無繩跳完全不卡天花板」短影音！', keywords: ['防捲邊織布彈力圈', '室內靜音無繩跳繩', '居家練臀有氧套組'], route: '測款：賣貨便 (IG) + 蝦皮 → 放量：momo mo店+ + 酷澎', compliance: '純物理運動織帶＋無電跳繩（不含電子計數電池款！），100% 免 BSMI。' },
         { id: 'FIT-03', cat: 'FIT', catLabel: '居家/健身', name: '22 合 1 多角度可折疊加厚 ABS 伏地挺身訓練板（附防滑矽膠手把＋拉繩）', spec: '加厚工程級 ABS（承重 300kg）四色分區導向孔（胸/肩/背/三頭精準發力），可折疊收納進床底＋止滑墊。', rmb: 26, rmbRange: '¥18–¥34', weight: 1.25, price: 690, q1688: '多功能俯卧撑板 折叠 加厚 健身训练板', art: 'pushup_board', pain: '徒手做伏地挺身手腕折角疼痛，廉價薄板做到一半卡槽裂開或底面沒防滑墊整塊飛出去。', audience: '18–40 歲居家增肌男性、沒時間去健身房的爸爸或學生族群。', platforms: '測款：蝦皮＋露天 → 放量：酷澎 24H 現貨＋蝦皮', promo: '拍「徒手做手腕痛 vs 握把立起垂直發力＋10 秒插換紅藍黃綠肌群」；附贈一週 4 天居家課表小卡。', keywords: ['多功能伏地挺身板', '居家胸肌訓練板', '護腕折疊健身板'], route: '測款：蝦皮 → 放量：酷澎 + 蝦皮現貨', compliance: '純 ABS 塑膠＋矽膠物理器材，免 BSMI/NCC，確認無電子計數模組。' },
         { id: 'FIT-04', cat: 'FIT', catLabel: '居家/健身', name: '10–100kg「純機械計數包膠握力器＋指力伸展帶 5 件組」（免電池）', spec: '加粗 3.5mm 電鍍高碳鋼彈簧、TPR 軟膠防滑人體工學握把，底端純機械齒輪計數（非電子免充電）。', rmb: 22, rmbRange: '¥15–¥28', weight: 0.45, price: 590, q1688: '机械计数握力器 可调节 100kg 五件套 手指训练', art: 'hand_gripper', pain: '普通塑膠握力器磅數太輕像玩具，廉價電子計數款用兩週沒電就廢掉且有電池檢舉風險。', audience: '攀岩/羽球/網球/重訓愛好者、吉他手練指力、常抱小孩的爸媽前臂鍛鍊。', platforms: '測款：蝦皮＋露天 → 放量：酷澎現貨', promo: '強調「10–100kg 無段調整＋純機械計數不用電池永遠不壞＋一次給足 5 件組」，搭運動用品免運湊單。', keywords: ['100kg可調握力器', '機械計數練前臂器', '羽球攀岩指力套組'], route: '測款：蝦皮 → 放量：酷澎 + 蝦皮現貨', compliance: '純機械彈簧計數器（務必確認無鈕扣電池款！），100% 免商檢。' },
-        { id: 'FIT-05', cat: 'FIT', catLabel: '居家/健身', name: '加厚 10mm TPE 防滑「手風琴摺疊瑜珈墊＋高密度軟木瑜珈磚 2 入組」', spec: '無味環保閉孔 TPE 雙面水波防滑＋秒摺疊方形塊（可疊當加厚跪墊保護膝蓋），配高密度軟木磚不變形。', rmb: 46, rmbRange: '¥36–¥58', weight: 1.65, price: 1090, q1688: '折叠瑜伽垫 TPE 防滑 加厚 软木瑜伽砖 套装', art: 'yoga_set', pain: '捲筒瑜珈墊每次鋪開兩邊都翹起來，流汗打滑還佔衣櫃空間、清潔死角卡灰塵。', audience: '居家伸展／瑜珈／皮拉提斯女生、想在客廳鋪墊做核心運動的居家族（破千吃方案二）。', platforms: '測款：蝦皮（$1,090 吃方案二 $60）＋賣貨便 → 放量：momo mo店+＋酷澎', promo: '拍「捲筒墊兩邊翹起 vs 摺疊墊一甩平貼地板＋可折疊墊在膝蓋下跪姿棒式不痛」；軟木磚質感直接拉高賣場格調！', keywords: ['摺疊防滑瑜珈墊', '加厚護膝TPE運動墊', '軟木瑜珈磚套組'], route: '測款：蝦皮 + 賣貨便 → 放量：momo mo店+ + 酷澎', compliance: '純 TPE＋軟木加工運動器材（確認軟木經高溫壓製加工免檢疫），破千吃方案二 $60。' }
+        { id: 'FIT-05', cat: 'FIT', catLabel: '居家/健身', name: '加厚 10mm TPE 防滑「手風琴摺疊瑜珈墊＋高密度軟木瑜珈磚 2 入組」', spec: '無味環保閉孔 TPE 雙面水波防滑＋秒摺疊方形塊（可疊當加厚跪墊保護膝蓋），配高密度軟木磚不變形。', rmb: 46, rmbRange: '¥36–¥58', weight: 1.65, price: 1090, q1688: '折叠瑜伽垫 TPE 防滑 加厚 软木瑜伽砖 套装', art: 'yoga_set', pain: '捲筒瑜珈墊每次鋪開兩邊都翹起來，流汗打滑還佔衣櫃空間、清潔死角卡灰塵。', audience: '居家伸展／瑜珈／皮拉提斯女生、想在客廳鋪墊做核心運動的居家族（破千吃方案二）。', platforms: '測款：蝦皮（$1,090 吃方案二 $60）＋賣貨便 → 放量：momo mo店+＋酷澎', promo: '拍「捲筒墊兩邊翹起 vs 摺疊墊一甩平貼地板＋可折疊墊在膝蓋下跪姿棒式不痛」；軟木磚質感直接拉高賣場格調！', keywords: ['摺疊防滑瑜珈墊', '加厚護膝TPE運動墊', '軟木瑜珈磚套組'], route: '測款：蝦皮 + 賣貨便 → 放量：momo mo店+ + 酷澎', compliance: '純 TPE＋軟木加工運動器材（確認軟木經高溫壓製加工免檢疫），破千吃方案二 $60。' },
+
+        // DRP (8) — 第 11 大分類：代發免備貨（客人下單 → 1688 一件代發 → 集運直送台灣，零庫存）
+        { id: 'DRP-01', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '10–14 天', name: 'PBT 五面熱昇華鍵帽 142 鍵大全套（Cherry 原廠高度，相容 61–108 配列）', spec: '1.5mm 加厚 PBT 霧面抗打油、五面熱昇華字符不褪色，142 鍵含分離空格與 ISO/7U 增補，吸塑硬盒防壓。', rmb: 48, rmbRange: '¥40–¥70', weight: 0.50, price: 990, q1688: 'PBT 五面热升华 键帽 全套 142键 cherry原厂高度 一件代发', art: 'keycaps', pain: '便宜 ABS 鍵帽用三個月就打油發亮，鍵數太少（104 鍵）裝到 75%/98 配列缺右 Shift 與分離空格。', audience: '客製化鍵盤玩家、學生與電競族（習慣「團購等 2 週」文化，最能接受預購等待）。', platforms: '主攻：賣貨便（巴哈/Threads 鍵盤社團團購 0% 抽成）＋蝦皮較長備貨（設定 10 天，預購費 3%）', promo: 'Threads 發「同一把鍵盤換 3 套主題」輪播圖；以「開團 → 截團 → 統一下單」團購模式湊單，等待期反而成為話題。', keywords: ['PBT熱昇華鍵帽', '機械鍵盤鍵帽全套', '142鍵大全套'], route: '測款：賣貨便團購 + 蝦皮較長備貨 → 爆款主題轉輕備貨現貨', compliance: '純 PBT 塑膠零件免 BSMI/NCC；主題圖案務必避開動漫 IP 與品牌商標（侵權檢舉風險最高）。' },
+        { id: 'DRP-02', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: '316L 鈦鋼不褪色極簡鎖骨鍊＋手鍊 2 件組（防汗可碰水）', spec: '醫用級 316L 不鏽鋼真空電鍍、可洗澡游泳不氧化變黑，蛇骨鍊/O 字鍊極簡款，附絨布袋單件分裝。', rmb: 12, rmbRange: '¥6–¥18（2 件）', weight: 0.05, price: 490, q1688: '316L钛钢 不褪色 锁骨链 手链 套装 极简 一件代发', art: 'necklace', pain: '夜市合金飾品戴一週就掉色發綠、碰汗水起疹子；網拍單條 NT$199 運費比項鍊還貴。', audience: '18–30 歲學生與上班族女生、情侶對鍊送禮、極簡穿搭族（重視「不褪色、可洗澡」）。', platforms: '主攻：蝦皮較長備貨（2 件組拉高客單）＋IG/Threads 導賣貨便', promo: 'Reels 拍「戴著洗澡/游泳一週前後對比」實測；母親節/情人節前 3 週提前開預購，強調「下單後約 7–12 天到」。', keywords: ['316L不褪色項鍊', '鈦鋼鎖骨鍊', '可碰水極簡手鍊'], route: '測款：蝦皮較長備貨 + 賣貨便 → 熱賣款式改輕備貨', compliance: '金屬飾品免 BSMI；文案勿寫「抗過敏、醫療級療效」，改寫「316L 不鏽鋼材質」。' },
+        { id: 'DRP-03', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: '不鏽鋼雙面雷雕「客製寵物防走失名牌」2 入組（附靜音矽膠圈）', spec: '304 不鏽鋼雷射雙面雕刻（名字＋主人電話），矽膠靜音圈防叮噹聲，工廠接單後依備註刻字一件出貨。', rmb: 9, rmbRange: '¥5–¥12（2 入含刻字）', weight: 0.04, price: 490, q1688: '不锈钢 宠物狗牌 激光刻字 定制 防走失 一件代发', art: 'pet_tag', pain: '寵物店名牌刻字要等兩週還只刻單面，壓克力名牌被咬碎、金屬牌走路叮噹響讓貓咪緊張。', audience: '新手貓狗飼主、常帶毛孩出門露營/散步的家庭、送寵物生日禮物的飼主。', platforms: '主攻：蝦皮較長備貨（客製商品買家天然接受等待）＋賣貨便（寵物社團）', promo: '拍「刻字特寫＋手機掃 QR 撥電話」短片；聊聊收刻字內容後直接轉給工廠，主打「客製化本來就要做，等一週很合理」。', keywords: ['客製寵物名牌', '狗牌刻字', '防走失貓牌'], route: '測款：蝦皮較長備貨 + 寵物社團 → 穩定後找台灣雷雕機自製', compliance: '純金屬配件免認證；客製刻字內容需人工核對錯字，誤刻不可退需於賣場註明。' },
+        { id: 'DRP-04', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: 'MagSafe 磁吸素皮卡套＋隱藏式指環支架（N52 強磁）', spec: 'N52 強磁環＋超纖素皮，可放 3 張卡（悠遊卡/信用卡），背面金屬指環可橫豎立支架，iPhone 12–17 皆相容。', rmb: 14, rmbRange: '¥10–¥18', weight: 0.07, price: 590, q1688: 'magsafe 磁吸卡包 支架 皮革 N52强磁 一件代发', art: 'magsafe_wallet', pain: '廉價磁吸卡套磁力弱、走路一甩就掉；PU 皮兩個月就脫皮掉漆。', audience: 'iPhone 通勤族、刷悠遊卡搭捷運的上班族、喜歡極簡少帶錢包的人。', platforms: '主攻：蝦皮較長備貨＋Threads 導賣貨便（多色多款鋪貨不壓庫存）', promo: '拍「卡套吸手機倒掛甩動不掉＋橫放追劇支架」15 秒影片；一次上架 8 色，用數據找出賣最好的顏色再備貨。', keywords: ['MagSafe磁吸卡套', '磁吸卡包支架', 'iPhone磁吸皮革卡夾'], route: '測款：蝦皮多色代發鋪貨 → 前 2 名顏色轉輕備貨現貨', compliance: '無電子元件（純磁鐵＋皮革）免 NCC/BSMI；文案不可使用 Apple 商標圖或「原廠」字樣。' },
+        { id: 'DRP-05', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: '原紗冰絲 UPF50+ 可拆帽簷連帽防曬外套（男女同款）', spec: '涼感錦綸原紗彈力布、加長帽簷可拆、拇指扣袖口防曬手背，可捲收成小袋放包包。', rmb: 38, rmbRange: '¥30–¥50', weight: 0.32, price: 890, q1688: '冰丝防晒衣 UPF50+ 原纱 可拆帽檐 男女 一件代发', art: 'sun_jacket', pain: '一般防曬外套悶熱不透氣、洗兩次就起毛球，帽簷太短騎機車臉照樣曬。', audience: '騎機車通勤族、戶外運動與爬山族、怕曬的學生與上班族（3–9 月台灣剛需）。', platforms: '主攻：蝦皮較長備貨（季節性：2 月底開始預購）＋露天', promo: '拍「紫外線卡測試變色 vs 穿上不變色」＋機車實騎影片；提前在 2–3 月開預購搶先排名，5 月高峰再轉輕備貨。', keywords: ['冰絲防曬外套', 'UPF50防曬衣', '機車涼感外套'], route: '測款：2–3 月蝦皮代發預購 → 4–8 月熱賣色碼轉輕備貨', compliance: '紡織品依《商品標示法》須在賣場與吊牌標示中文成分、產地、洗滌方式；UPF 數值請要求工廠提供檢測報告。' },
+        { id: 'DRP-06', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '8–14 天', name: '來圖客製雙面 UV 壓克力立牌＋底座（寵物/情侶/婚禮小物）', spec: '3mm 高透壓克力雙面 UV 彩印，可切形（沿人物輪廓），附插槽底座，買家上傳照片 → 工廠排版打樣一件起做。', rmb: 10, rmbRange: '¥3–¥12', weight: 0.10, price: 490, q1688: '亚克力立牌 定制 来图 双面UV 一件起做 一件代发', art: 'acrylic_stand', pain: '台灣客製立牌店起做量高、單件報價 NT$600+ 且要等兩週以上。', audience: '寵物飼主、情侶紀念日、婚禮小物與畢業禮物買家（客製商品天生不需庫存）。', platforms: '主攻：蝦皮較長備貨＋賣貨便（IG 寵物帳號合作導流）', promo: '主打「寵物照片 → 毛孩立牌」前後對比，找 3–5 個寵物 IG 帳號換贈；聊聊提供排版確認圖增加信任。', keywords: ['客製壓克力立牌', '寵物照片立牌', '情侶紀念禮物'], route: '測款：蝦皮客製代發 → 單量穩定後擴充鑰匙圈/冰箱貼同工廠加購', compliance: '只接受買家本人拍攝照片；拒接動漫/明星/品牌圖（著作權與商標侵權），需於賣場明列。' },
+        { id: 'DRP-07', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: '雙面雙色防潑水 PU 皮革大桌墊 90×45cm（鎖邊不翹）', spec: '雙面不同色可翻面使用、防潑水防油、2mm 加厚包邊縫線不捲邊，滑鼠可直接在上面使用。', rmb: 15, rmbRange: '¥9–¥20', weight: 0.55, price: 590, q1688: '皮革桌垫 大号 双面双色 防水 锁边 90x45 一件代发', art: 'desk_mat', pain: '布面滑鼠墊打翻飲料就留漬發臭，便宜皮墊捲邊翹角、太薄壓出鍵盤痕。', audience: '居家辦公族、學生書桌改造、桌搭玩家（可搭配 DSK 系列手托一起推）。', platforms: '主攻：蝦皮較長備貨＋賣貨便（搭桌搭社群貼文）', promo: '拍「咖啡潑上一擦即淨＋翻面換色」短片；與 DSK 系列手托/增高架做「桌搭組合」關聯推薦。', keywords: ['皮革大桌墊', '雙面防水桌墊', '桌搭滑鼠墊'], route: '測款：蝦皮多色代發 → 熱賣色系轉輕備貨並與 DSK 系列組合', compliance: '純 PU 皮革家飾免認證；長條捲筒包裝需確認集運材積計費。' },
+        { id: 'DRP-08', cat: 'DRP', catLabel: '代發免備貨', mode: 'dropship', leadTime: '7–12 天', name: '大容量防潑水尼龍餃子包斜背包（可調長背帶＋內袋分層）', spec: '高密度防潑水尼龍、可放 13 吋平板＋水壺、YKK 規格拉鍊、加寬可調背帶不勒肩。', rmb: 28, rmbRange: '¥18–¥35', weight: 0.38, price: 790, q1688: '尼龙饺子包 大容量 斜挎包 防泼水 轻便 一件代发', art: 'dumpling_bag', pain: '帆布斜背包下雨就濕透變形，網購便宜款拉鍊兩個月就壞、背帶細勒肩膀。', audience: '大學生、通勤上班族、旅行輕裝族（韓系/日系穿搭族群）。', platforms: '主攻：蝦皮較長備貨＋露天＋小紅書/IG 穿搭導流賣貨便', promo: '拍「裝滿平板＋水壺＋雨傘一次塞進去」容量實測＋淋水測試；穿搭帳號 OOTD 合作。', keywords: ['尼龍餃子包', '防潑水斜背包', '大容量通勤包'], route: '測款：蝦皮多色代發 → 熱賣色轉輕備貨', compliance: '箱包類免認證；需標示中文材質與產地，勿使用品牌相似 LOGO。' }
       ];
 
-      const DEFAULT_SYNC_CFG = { fx: 4.55, freight: 85, tax: 5, pack: 25 };
+      const DEFAULT_SYNC_CFG = { fx: 4.55, freight: 85, tax: 5, pack: 25, dsFreight: 140 };
+      const DS_DOMESTIC_RMB = 5;      // 1688 一件代發 → 集運倉國內快遞
+      const DS_MIN_KG = 0.5;          // 集運直郵每件最低計費重量
+      const DS_PREORDER_PCT = 3;      // 蝦皮較長備貨（3 天以上）預購服務費
       let syncConfig = Object.assign({}, DEFAULT_SYNC_CFG, loadJSON(STORAGE_KEYS.SYNC_CFG, {}));
       let customSkus = loadJSON(STORAGE_KEYS.CUSTOM_SKUS, []);
       let skuNotes = loadJSON(STORAGE_KEYS.SKU_NOTES, {});
@@ -2714,13 +2752,21 @@
         return BASE_SKUS.concat(customSkus);
       }
 
-      function calcSkuMetrics(rmb, weight, price) {
+      function isDropship(sku) {
+        return !!sku && (sku.mode === 'dropship' || sku.cat === 'DRP');
+      }
+
+      function calcSkuMetrics(rmb, weight, price, mode) {
         const safeRmb = Math.max(0.5, Number(rmb) || 1);
-        const safeWeight = Math.max(0.05, Number(weight) || 0.3);
+        const safeWeight = Math.max(0.01, Number(weight) || 0.3);
         const safePrice = Math.max(1, Number(price) || 1);
-        const landed = Math.round(safeRmb * syncConfig.fx * (1 + syncConfig.tax / 100) + safeWeight * syncConfig.freight + syncConfig.pack);
+        const ds = mode === 'dropship';
+        const landed = ds
+          ? Math.round((safeRmb + DS_DOMESTIC_RMB) * syncConfig.fx + Math.max(safeWeight, DS_MIN_KG) * syncConfig.dsFreight)
+          : Math.round(safeRmb * syncConfig.fx * (1 + syncConfig.tax / 100) + safeWeight * syncConfig.freight + syncConfig.pack);
         const shopeeShip = Math.min(Math.round(safePrice * 0.06), 60);
-        const shopeeFee = Math.round(shopeeShip + safePrice * 0.06 + safePrice * 0.025 + 2.5);
+        const preorderFee = ds ? safePrice * (DS_PREORDER_PCT / 100) : 0;
+        const shopeeFee = Math.round(shopeeShip + safePrice * 0.06 + safePrice * 0.025 + 2.5 + preorderFee);
         const profit = safePrice - landed - shopeeFee;
         const marginPct = Math.round((profit / safePrice) * 100);
         return { landed: landed, shopeeShip: shopeeShip, shopeeFee: shopeeFee, profit: profit, marginPct: marginPct };
@@ -2732,7 +2778,7 @@
         const rmb = (noteObj.calRmb > 0) ? Number(noteObj.calRmb) : Number(raw.rmb);
         const weight = (noteObj.calWeight > 0) ? Number(noteObj.calWeight) : Number(raw.weight);
         const price = (noteObj.calPrice > 0) ? Number(noteObj.calPrice) : Number(raw.price);
-        const metrics = calcSkuMetrics(rmb, weight, price);
+        const metrics = calcSkuMetrics(rmb, weight, price, isDropship(raw) ? 'dropship' : 'stock');
         const isCalibrated = !!(noteObj.calRmb || noteObj.calWeight || noteObj.calPrice);
         const customUrl = (noteObj.customUrl && noteObj.customUrl.trim()) ? noteObj.customUrl.trim() : (raw.customUrl || '');
         const customImg = (noteObj.customImg && noteObj.customImg.trim()) ? noteObj.customImg.trim() : (raw.customImg || '');
@@ -2792,12 +2838,14 @@
       const syncFreightEl = document.getElementById('sync-freight');
       const syncTaxEl = document.getElementById('sync-tax');
       const syncPackEl = document.getElementById('sync-pack');
+      const syncDsFreightEl = document.getElementById('sync-ds-freight');
 
       function applySyncInputs() {
         syncFxEl.value = syncConfig.fx;
         syncFreightEl.value = syncConfig.freight;
         syncTaxEl.value = syncConfig.tax;
         syncPackEl.value = syncConfig.pack;
+        syncDsFreightEl.value = syncConfig.dsFreight;
       }
       applySyncInputs();
 
@@ -2806,13 +2854,14 @@
         this.classList.toggle('is-active', syncBarEl.classList.contains('open'));
       });
 
-      [syncFxEl, syncFreightEl, syncTaxEl, syncPackEl].forEach(function (inp) {
+      [syncFxEl, syncFreightEl, syncTaxEl, syncPackEl, syncDsFreightEl].forEach(function (inp) {
         inp.addEventListener('input', function () {
           syncConfig = {
             fx: Math.max(3.0, Math.min(7.0, Number(syncFxEl.value) || DEFAULT_SYNC_CFG.fx)),
             freight: Math.max(20, Math.min(400, Number(syncFreightEl.value) || DEFAULT_SYNC_CFG.freight)),
             tax: Math.max(0, Math.min(30, Number(syncTaxEl.value) || 0)),
-            pack: Math.max(0, Math.min(300, Number(syncPackEl.value) || 0))
+            pack: Math.max(0, Math.min(300, Number(syncPackEl.value) || 0)),
+            dsFreight: Math.max(40, Math.min(400, Number(syncDsFreightEl.value) || DEFAULT_SYNC_CFG.dsFreight))
           };
           saveJSON(STORAGE_KEYS.SYNC_CFG, syncConfig);
           renderSkuLedger();
@@ -2948,6 +2997,8 @@
       function renderSkuLedger() {
         const list = getFilteredSkus();
         skuLedgerBody.innerHTML = '';
+        const drpBanner = document.getElementById('drp-banner');
+        if (drpBanner) drpBanner.style.display = activeCat === 'DRP' ? 'block' : 'none';
 
         if (list.length === 0) {
           skuLedgerBody.innerHTML = '<div style="padding:42px 20px;text-align:center;color:var(--muted);font-size:16px;">查無符合條件的選品，請更換關鍵字或切換全部分類。</div>';
@@ -2985,6 +3036,13 @@
           mobMetric.className = 'mini-badge mobile-only-metric';
           mobMetric.textContent = '¥' + s.rmb + ' · ~' + s.marginPct + '%';
           badges.appendChild(mobMetric);
+          if (isDropship(s)) {
+            const b = document.createElement('span');
+            b.className = 'mini-badge';
+            b.style.cssText = 'background:#DB2777;color:#FFFFFF;border-color:#DB2777;';
+            b.textContent = '代發免備貨 · ' + (s.leadTime || '7–14 天');
+            badges.appendChild(b);
+          }
           if (s.isCustom) {
             const b = document.createElement('span');
             b.className = 'mini-badge custom';
@@ -3109,6 +3167,12 @@
         document.getElementById('d-landed').textContent = 'NT$' + s.landed.toLocaleString();
         document.getElementById('d-price').textContent = 'NT$' + s.price.toLocaleString();
         document.getElementById('d-plan-tip').textContent = s.price > 1000 ? '跨過破千線省抽成 ($60)' : '建議搭配件湊破千';
+        const dsMode = isDropship(s);
+        document.getElementById('d-landed-label').textContent = dsMode ? '代發直郵到府成本' : '正式報關落地';
+        if (dsMode) {
+          document.getElementById('d-weight').textContent = '計費 ' + Math.max(s.weight, DS_MIN_KG) + 'kg · 到貨 ' + (s.leadTime || '7–14 天');
+          document.getElementById('d-plan-tip').textContent = '已含蝦皮預購費 ' + DS_PREORDER_PCT + '%';
+        }
 
         const profitEl = document.getElementById('d-profit');
         profitEl.textContent = (s.profit >= 0 ? 'NT$' : '-NT$') + Math.abs(s.profit).toLocaleString();
@@ -3326,11 +3390,11 @@
         const rmb = Math.max(0, Number(document.getElementById('new-rmb').value) || 0);
         const w = Math.max(0, Number(document.getElementById('new-weight').value) || 0);
         const price = Math.max(1, Number(document.getElementById('new-price').value) || 1);
-        const m = calcSkuMetrics(rmb, w, price);
+        const m = calcSkuMetrics(rmb, w, price, document.getElementById('new-cat').value === 'DRP' ? 'dropship' : 'stock');
         document.getElementById('new-preview-landed').textContent = 'NT$' + m.landed;
         document.getElementById('new-preview-margin').textContent = '~' + m.marginPct + '%';
       }
-      ['new-rmb', 'new-weight', 'new-price'].forEach(function (id) {
+      ['new-rmb', 'new-weight', 'new-price', 'new-cat'].forEach(function (id) {
         document.getElementById(id).addEventListener('input', updateNewSkuPreview);
       });
 
@@ -3360,12 +3424,14 @@
 
         const existingInCat = getAllSkus().filter(function (s) { return s.cat === cat; }).length;
         const id = cat + '-U' + String(existingInCat + 1).padStart(2, '0');
-        const m = calcSkuMetrics(rmb, weight, price);
+        const m = calcSkuMetrics(rmb, weight, price, cat === 'DRP' ? 'dropship' : 'stock');
 
         const newSku = {
           id: id,
           cat: cat,
           catLabel: CAT_META[cat].label,
+          mode: cat === 'DRP' ? 'dropship' : 'stock',
+          leadTime: cat === 'DRP' ? '7–14 天' : '',
           name: name,
           spec: spec,
           rmb: rmb,
@@ -3384,7 +3450,7 @@
           promo: promo,
           keywords: kwRaw ? kwRaw.split(/[,，、]+/).map(function (k) { return k.trim(); }).filter(Boolean) : [name.slice(0, 8), CAT_META[cat].label],
           route: platforms,
-          compliance: '自訂補充品項，上架前請雙重確認無 BSMI/NCC/PIF 認證規定。',
+          compliance: cat === 'DRP' ? '代發品項：買家須完成 EZ WAY 實名認證；完稅價格 ≤ NT$2,000 且半年內第 1–6 次免稅；上架前確認無 BSMI/NCC/PIF 規定。' : '自訂補充品項，上架前請雙重確認無 BSMI/NCC/PIF 認證規定。',
           isCustom: true
         };
 
@@ -3534,12 +3600,12 @@
       document.getElementById('shortlist-export-csv').addEventListener('click', function () {
         const all = getAllSkus();
         if (!shortlist.length) { showToast('清單目前為空'); return; }
-        const rows = [['SKU ID', '分類', '商品名稱', '進價(RMB)', '1688參考區間', '重量(kg)', '落地成本(TWD)', '建議售價(TWD)', '實算淨利率(%)', '適合客群', '適合平台', '宣傳方式', '追蹤狀態', '1688貨源連結', '個人筆記']];
+        const rows = [['SKU ID', '分類', '出貨模式', '商品名稱', '進價(RMB)', '1688參考區間', '重量(kg)', '落地成本(TWD)', '建議售價(TWD)', '實算淨利率(%)', '適合客群', '適合平台', '宣傳方式', '追蹤狀態', '1688貨源連結', '個人筆記']];
         shortlist.forEach(function (entry) {
           const raw = all.find(function (x) { return x.id === entry.id; });
           if (!raw) return;
           const s = getEffectiveSku(raw);
-          rows.push([s.id, s.catLabel, s.name, s.rmb, s.rmbRange || '', s.weight, s.landed, s.price, s.marginPct, s.audience || '', s.platforms || '', s.promo || '', entry.status, build1688SearchUrl(s, false), s.noteText || '']);
+          rows.push([s.id, s.catLabel, isDropship(s) ? '代發免備貨(' + (s.leadTime || '7–14 天') + ')' : '輕備貨', s.name, s.rmb, s.rmbRange || '', s.weight, s.landed, s.price, s.marginPct, s.audience || '', s.platforms || '', s.promo || '', entry.status, build1688SearchUrl(s, false), s.noteText || '']);
         });
         const csv = '\uFEFF' + rows.map(function (r) {
           return r.map(function (cell) { return '"' + String(cell).replace(/"/g, '""') + '"'; }).join(',');
@@ -3576,6 +3642,7 @@
             '2. 針對台灣環境與使用習慣改良規格，拒絕一碰就壞的薄料公版\n' +
             '3. 建議定價：NT$' + sku.price.toLocaleString() + (sku.price > 1000 ? '（已跨過蝦皮 NT$1,000，搭配方案二免運抽成封頂 $60，預估淨利率 ' + sku.marginPct + '%）' : '（建議可搭加購配件組合破 NT$1,000，預估淨利率 ' + sku.marginPct + '%）') + '\n\n' +
             '📌 合規與出貨提醒：' + sku.compliance + '\n' +
+            (isDropship(sku) ? '🚚 預購出貨說明（代發品必放）：本商品為海外直送預購，下單後約 ' + (sku.leadTime || '7–14 天') + ' 送達；收件人須先下載「EZ WAY 易利委」完成實名認證並於通知時按下申報確認，否則無法通關。\n' : '') +
             '🔍 搜尋標籤：' + (sku.keywords || []).map(function (k) { return '#' + k; }).join(' ');
         }
         return '【1688 阿里旺旺詢價／拿樣話術（可直接貼上發送）】\n\n' +
@@ -3583,7 +3650,8 @@
           '1. 【報價與階梯價】請問單件拿樣價格多少？後續 30 / 50 / 100 件起批的含稅／不含稅報價是多少？（我們目前測算基準為 ¥' + sku.rmb + ' 左右）\n' +
           '2. 【痛點改良確認】我們特別在意耐用度（希望改善：' + sku.pain + '），貴廠這款規格是否能對應：' + sku.spec + '？\n' +
           '3. 【報關資料】請問單個產品的實際毛重（參考 ' + sku.weight + 'kg）、外箱尺寸與單箱裝箱數是多少？（我們需要正式報關申報用）\n' +
-          '4. 【包裝與防撞】發往台灣集運倉是否能提供加厚護角或獨立中性牛皮紙盒，避免運輸壓損？\n\n' +
+          '4. 【包裝與防撞】發往台灣集運倉是否能提供加厚護角或獨立中性牛皮紙盒，避免運輸壓損？\n' +
+          (isDropship(sku) ? '5. 【一件代發】我們走一件代發模式：請問是否支援代發價？下單後幾小時內發貨？能否中性包裝、包裹內不放任何價格單與店鋪名片？缺貨時能否第一時間通知？\n' : '') + '\n' +
           '如果品質穩定，我們每週固定補單，麻煩協助報價並發實拍細節圖，謝謝！';
       }
 
@@ -3723,14 +3791,18 @@
 
       function loadSkuIntoCalc(sku) {
         const eff = getEffectiveSku(sku) || sku;
+        const ds = isDropship(eff);
         cRmb.value = eff.rmb;
         cFx.value = syncConfig.fx;
-        cWeight.value = eff.weight;
-        cFreight.value = syncConfig.freight;
-        cTax.value = syncConfig.tax;
-        cPack.value = syncConfig.pack;
+        // 代發模式：重量以 0.5kg 最低計費、改用集運直郵運費、免稅（≤NT$2,000）、國內快遞 ¥5 折入雜費、預購費 3%
+        cWeight.value = ds ? Math.max(eff.weight, DS_MIN_KG) : eff.weight;
+        cFreight.value = ds ? syncConfig.dsFreight : syncConfig.freight;
+        cTax.value = ds ? 0 : syncConfig.tax;
+        cPack.value = ds ? Math.round(DS_DOMESTIC_RMB * syncConfig.fx) : syncConfig.pack;
         cPrice.value = eff.price;
-        document.getElementById('calc-loaded-sku').textContent = 'ACTIVE SKU: ' + eff.id + ' — ' + eff.name.slice(0, 16);
+        prepRate = ds ? DS_PREORDER_PCT : 0;
+        document.querySelectorAll('#c-prep-switch .prep-opt').forEach(function (b) { b.classList.toggle('active', Number(b.dataset.prep) === prepRate); });
+        document.getElementById('calc-loaded-sku').textContent = 'ACTIVE SKU: ' + eff.id + (ds ? ' [代發]' : '') + ' — ' + eff.name.slice(0, 16);
         document.querySelectorAll('.preset-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.sku === eff.id); });
         calcSkuSelect.value = eff.id;
         runCalc();
